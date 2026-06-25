@@ -1,0 +1,6 @@
+# Core demo runs offline on the standard library + pydantic only.
+pydantic>=1.10
+
+# Optional — only needed to run against a real provider:
+#   pip install anthropic   # --provider anthropic  (claude-opus-4-8)
+#   pip install openai      # --provider openai      (gpt-4o)

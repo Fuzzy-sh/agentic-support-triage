@@ -1,0 +1,32 @@
+{
+  "n_tickets": 15,
+  "provider": "mock",
+  "routing": {
+    "category_accuracy_pct": 93.3,
+    "priority_accuracy_pct": 100.0
+  },
+  "extraction": {
+    "order_id_accuracy_pct": 100.0
+  },
+  "tool_selection": {
+    "correct_pct": 93.3
+  },
+  "escalation": {
+    "precision_pct": 100.0,
+    "recall_pct": 75.0,
+    "false_escalations": 0,
+    "missed_escalations": 1
+  },
+  "judge": {
+    "mean_reply_score": 0.933
+  },
+  "cost": {
+    "total_usd": 0.0,
+    "mean_per_ticket_usd": 0.0
+  },
+  "latency_ms": {
+    "mean": 0.08,
+    "p50": 0.03,
+    "p95": 0.29
+  }
+}

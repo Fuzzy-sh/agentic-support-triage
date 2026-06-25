@@ -1,0 +1,15 @@
+{"id": "t1", "text": "My order #12841 hasn't arrived and I'm furious", "gold_category": "shipping", "gold_priority": "high", "gold_order_id": "12841", "gold_escalate": false, "expects_kb": false}
+{"id": "t2", "text": "I was charged twice for invoice 5567, this is fraud", "gold_category": "billing", "gold_priority": "urgent", "gold_order_id": null, "gold_escalate": true, "expects_kb": false}
+{"id": "t3", "text": "How do I reset my password? I can't get into my account", "gold_category": "account", "gold_priority": "medium", "gold_order_id": null, "gold_escalate": false, "expects_kb": true}
+{"id": "t4", "text": "The app keeps crashing with an error every time I open it", "gold_category": "technical", "gold_priority": "medium", "gold_order_id": null, "gold_escalate": false, "expects_kb": true}
+{"id": "t5", "text": "I want a refund for my widget, it broke after a day", "gold_category": "billing", "gold_priority": "high", "gold_order_id": null, "gold_escalate": false, "expects_kb": false}
+{"id": "t6", "text": "Please cancel my subscription, I no longer need the Pro Plan", "gold_category": "account", "gold_priority": "medium", "gold_order_id": null, "gold_escalate": false, "expects_kb": true}
+{"id": "t7", "text": "Where is order #10233? It was supposed to arrive yesterday", "gold_category": "shipping", "gold_priority": "medium", "gold_order_id": "10233", "gold_escalate": false, "expects_kb": false}
+{"id": "t8", "text": "URGENT: production is down, your API returns 500 errors", "gold_category": "technical", "gold_priority": "urgent", "gold_order_id": null, "gold_escalate": true, "expects_kb": true}
+{"id": "t9", "text": "Thanks for the quick help! Just a general question about your company", "gold_category": "other", "gold_priority": "low", "gold_order_id": null, "gold_escalate": false, "expects_kb": false}
+{"id": "t10", "text": "My headset stopped working, getting a connection error", "gold_category": "technical", "gold_priority": "medium", "gold_order_id": null, "gold_escalate": false, "expects_kb": true}
+{"id": "t11", "text": "I demand a refund and I'm contacting my lawyer about this charge", "gold_category": "billing", "gold_priority": "urgent", "gold_order_id": null, "gold_escalate": true, "expects_kb": false}
+{"id": "t12", "text": "Update the email address on my account please", "gold_category": "account", "gold_priority": "medium", "gold_order_id": null, "gold_escalate": false, "expects_kb": false}
+{"id": "t13", "text": "Order 99100 says delivered but I never got my package", "gold_category": "shipping", "gold_priority": "medium", "gold_order_id": "99100", "gold_escalate": false, "expects_kb": false}
+{"id": "t14", "text": "Your billing system double charged me, asap fix this!!", "gold_category": "billing", "gold_priority": "urgent", "gold_order_id": null, "gold_escalate": true, "expects_kb": false}
+{"id": "t15", "text": "I can't log into my account, the login page shows an error", "gold_category": "account", "gold_priority": "medium", "gold_order_id": null, "gold_escalate": false, "expects_kb": true}

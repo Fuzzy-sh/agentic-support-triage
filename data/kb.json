@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kb-login",
+    "title": "Reset your password and recover account access",
+    "keywords": "password reset login account access locked recover sign in",
+    "body": "Use the 'Forgot password' link on the sign-in page. A reset email arrives within 5 minutes."
+  },
+  {
+    "id": "kb-track",
+    "title": "Track your order and delivery status",
+    "keywords": "track order shipping delivery arrive package carrier where status",
+    "body": "Find live tracking under Orders -> Details. Carrier scans can lag 24h after dispatch."
+  },
+  {
+    "id": "kb-error",
+    "title": "Fix app crashes, connection errors, and 500s",
+    "keywords": "error crash bug app broken connection 500 fail technical not working",
+    "body": "Update to the latest version, clear cache, and retry. Persistent 500s should be reported with a timestamp."
+  },
+  {
+    "id": "kb-refund",
+    "title": "Refund policy and how to request one",
+    "keywords": "refund return money charge billing policy reimburse",
+    "body": "Refunds are available within 30 days of purchase and process to the original payment method in 5-7 days."
+  },
+  {
+    "id": "kb-cancel",
+    "title": "Cancel or pause a subscription",
+    "keywords": "cancel pause subscription account plan billing renewal stop",
+    "body": "Manage subscriptions under Account -> Billing. Cancelling stops the next renewal; access lasts to period end."
+  }
+]

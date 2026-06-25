@@ -1,0 +1,28 @@
+{
+  "ticket_id": "adhoc",
+  "text": "URGENT: production is down, your API returns 500 errors",
+  "routing": {
+    "category": "technical",
+    "priority": "urgent",
+    "confidence": 0.7,
+    "reason": "matched 1 technical keyword(s); urgency signal present"
+  },
+  "entities": {
+    "order_id": null,
+    "product": null,
+    "sentiment": "neutral",
+    "intent": "fix_problem"
+  },
+  "resolution": {
+    "draft_reply": "Thanks for reaching out \u2014 here's how to resolve this based on our help center.",
+    "escalate": true,
+    "kb_article_id": "kb-login",
+    "rationale": "escalated: sensitive/urgent signal"
+  },
+  "tools_used": [
+    "search_kb",
+    "escalate"
+  ],
+  "cost_usd": 0.0,
+  "latency_ms": 0.13
+}
