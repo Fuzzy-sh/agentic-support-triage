@@ -13,6 +13,11 @@ p95, and whether the drafted reply is actually grounded. This repo does both hal
 It runs **fully offline with a deterministic mock LLM** (no API key, no network), and
 swaps to **Claude (`claude-opus-4-8`)** or **GPT-4o** by changing one flag.
 
+**📓 Start here:** [`notebooks/01_agentic_triage_walkthrough.ipynb`](notebooks/01_agentic_triage_walkthrough.ipynb)
+— the pipeline walked end to end with executed output, then the harness isolating the two
+tickets it gets wrong (`t14` missed escalation, `t15` category boundary) and the regression
+gate firing on a simulated degradation. Runs offline, no API key.
+
 ## Architecture
 
 ```
@@ -134,6 +139,7 @@ reply, and the escalation decision.
 
 ```
 agentic-support-triage/
+├── notebooks/            # narrated walkthrough with executed output
 ├── src/
 │   ├── schemas.py        # typed agent contracts (Pydantic)
 │   ├── llm.py            # MockLLM + Anthropic + OpenAI behind one metered interface
